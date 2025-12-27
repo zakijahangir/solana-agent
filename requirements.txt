@@ -1,0 +1,8 @@
+# SOL/USDT Alert Agent Dependencies
+
+flask
+openai
+anthropic
+python-dotenv
+requests
+pandas
